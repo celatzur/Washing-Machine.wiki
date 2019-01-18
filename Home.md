@@ -1,7 +1,8 @@
 Welcome to the Washing-Machine wiki!
 
- static const uint8_t D0   = 16;
+NodeMCU Pinout
 
+ static const uint8_t D0   = 16;
  static const uint8_t D1   = 5;
  static const uint8_t D2   = 4;
  static const uint8_t D3   = 0;
