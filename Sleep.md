@@ -33,25 +33,25 @@ Wifi suspension occurs asynchronously, this means that the suspend request will 
 
 ### Example
 
---get current wifi suspension state
-print(wifi.suspend())
+`//get current wifi suspension state`
+`print(wifi.suspend())`
 
---Suspend WiFi for 10 seconds with suspend/resume callbacks
- cfg={}
- cfg.duration=10*1000*1000
- cfg.resume_cb=function() print("WiFi resume") end
- cfg.suspend_cb=function() print("WiFi suspended") end
+`//Suspend WiFi for 10 seconds with suspend/resume callbacks`
+ `cfg={}`
+ `cfg.duration=10*1000*1000`
+ `cfg.resume_cb=function() print("WiFi resume") end`
+ `cfg.suspend_cb=function() print("WiFi suspended") end`
 
- wifi.suspend(cfg)
+ `wifi.suspend(cfg)`
 
---Suspend WiFi for 10 seconds with suspend/resume callbacks and discard WiFi mode
- cfg={}
- cfg.duration=10*1000*1000
- cfg.resume_cb=function() print("WiFi resume") end
- cfg.suspend_cb=function() print("WiFfi suspended") end
- cfg.preserve_mode=false
+`//Suspend WiFi for 10 seconds with suspend/resume callbacks and discard WiFi mode`
+ `cfg={}`
+ `cfg.duration=10*1000*1000`
+ `cfg.resume_cb=function() print("WiFi resume") end`
+ `cfg.suspend_cb=function() print("WiFfi suspended") end`
+ `cfg.preserve_mode=false`
 
- wifi.suspend(cfg)
+ `wifi.suspend(cfg)`
 
 # wifi.resume()
 
@@ -80,9 +80,11 @@ nil
 ### Example
 
 `//Resume wifi from timed or indefinite sleep`
+
 `wifi.resume()`
 
 `//Resume wifi from timed or indefinite sleep w/ resume callback`
+
 `wifi.resume(function() print("WiFi resume") en`d)
 
 ### See also
