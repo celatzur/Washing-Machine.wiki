@@ -6,14 +6,14 @@ Suspend Wifi to reduce current consumption.
 
 ### Attention
 
-This is disabled by default. Modify PMSLEEP_ENABLE in app/include/user_config.h to enable it.
+This is disabled by default. Modify `PMSLEEP_ENABLE` in `app/include/user_config.h` to enable it.
 
 ### Note
 
 Wifi suspension occurs asynchronously, this means that the suspend request will only be processed when control of the processor is passed back to the SDK (after MySuspendFunction() has completed). The suspend callback also executes asynchronously and will only execute after wifi has been successfully been suspended.
 ### Syntax
 
-wifi.suspend({duration[, suspend_cb, resume_cb, preserve_mode]})
+`wifi.suspend({duration[, suspend_cb, resume_cb, preserve_mode]})`
 ### Parameters
 
     duration Suspend duration in microseconds(μs). If a suspend duration of 0 is specified, suspension will be indefinite (Range: 0 or 50000 - 268435454 μs (0:4:28.000454))
@@ -59,14 +59,14 @@ Wake up WiFi from suspended state or cancel pending wifi suspension.
 
 ### Attention
 
-This is disabled by default. Modify PMSLEEP_ENABLE in app/include/user_config.h to enable it.
+This is disabled by default. Modify `PMSLEEP_ENABLE` in `app/include/user_config.h` to enable it.
 
 ### Note
 
 Wifi resume occurs asynchronously, this means that the resume request will only be processed when control of the processor is passed back to the SDK (after MyResumeFunction() has completed). The resume callback also executes asynchronously and will only execute after wifi has resumed normal operation.
 ### Syntax
 
-wifi.resume([resume_cb])
+`wifi.resume([resume_cb])`
 Parameters
 
     resume_cb Callback to execute when WiFi wakes from suspension. !!! note "Note:"
@@ -78,11 +78,11 @@ Returns
 nil
 ### Example
 
---Resume wifi from timed or indefinite sleep
-wifi.resume()
+`//Resume wifi from timed or indefinite sleep`
+`wifi.resume()`
 
---Resume wifi from timed or indefinite sleep w/ resume callback
-wifi.resume(function() print("WiFi resume") end)
+`//Resume wifi from timed or indefinite sleep w/ resume callback`
+`wifi.resume(function() print("WiFi resume") en`d)
 
 ### See also
 
