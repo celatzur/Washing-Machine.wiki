@@ -67,15 +67,16 @@ Wifi resume occurs asynchronously, this means that the resume request will only 
 ### Syntax
 
 `wifi.resume([resume_cb])`
-Parameters
+
+### Parameters
 
     resume_cb Callback to execute when WiFi wakes from suspension. !!! note "Note:"
 
     Any previously provided callbacks will be replaced!
 
 Returns
-
 nil
+
 ### Example
 
 `//Resume wifi from timed or indefinite sleep`
@@ -89,4 +90,3 @@ nil
     wifi.suspend()
     node.sleep()
     node.dsleep()
-
