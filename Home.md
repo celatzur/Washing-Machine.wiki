@@ -25,3 +25,7 @@ NodeMCU Pinout
  #define D8 15 // SPI Bus SS (CS)
  #define D9 3 // RX0 (Serial console)
  #define D10 1 // TX0 (Serial console)
+
+<p align="center">
+<img src="https://github.com/celatzur/Washing-Machine/blob/master/images/NodeMCU_Pinout.png" width="308" height="270
+</p>
