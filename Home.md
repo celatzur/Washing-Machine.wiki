@@ -1,5 +1,9 @@
 Welcome to the Washing-Machine wiki!
 
+<p align="center">
+<img src="https://github.com/celatzur/Washing-Machine/blob/master/images/NodeMCU_Pinout.png" width="616" height="519
+</"p>
+
 NodeMCU Pinout
 
  static const uint8_t D0   = 16;
@@ -25,7 +29,3 @@ NodeMCU Pinout
  #define D8 15 // SPI Bus SS (CS)
  #define D9 3 // RX0 (Serial console)
  #define D10 1 // TX0 (Serial console)
-
-<p align="center">
-<img src="https://github.com/celatzur/Washing-Machine/blob/master/images/NodeMCU_Pinout.png" width="616" height="519
-</"p>
