@@ -27,5 +27,5 @@ NodeMCU Pinout
  #define D10 1 // TX0 (Serial console)
 
 <p align="center">
-<img src="https://github.com/celatzur/Washing-Machine/blob/master/images/NodeMCU_Pinout.png" width="308" height="270
-</p>
+<img src="https://github.com/celatzur/Washing-Machine/blob/master/images/NodeMCU_Pinout.png" width="616" height="519
+</"p>
